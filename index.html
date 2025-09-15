@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pagina inicial</title>
+    <style>
+        body{
+            /* Define a imagem de fundo usando o URL */
+            background-image: url('Fundo_xadrez.png');
+            /* Centraliza a imagem na tela */
+            background-position: center;
+            /* Impede que a imagem se repita */
+            background-repeat: no-repeat;
+            /* Ajusta o tamanho da imagem para cobrir toda a área */
+            background-size: cover;
+            /* Mantém a imagem fixa enquanto a página rola */
+            background-attachment: fixed;
+            /* Define a cor do texto para uma cor clara para que seja visível sobre o fundo escuro */
+            color: #f5f5f5;
+                    }
+        #corpo{
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            margin: 0;
+            display: flex;
+            justify-content: center;
+            justify-items: center;
+        }
+        #plataforma{
+            top: 20%;
+            display: grid;
+            grid-template-columns: repeat(9, 1fr); /* 8 colunas iguais */ 
+            position: absolute;
+            justify-content: center;
+            width: 35%;
+            padding: 5px;
+            /*gap: -100px;*/
+            height:70%;
+            
+            
+        }
+        #posicoes{
+            display: block;
+            position: relative;
+            width: 100%;
+            height: 100%;
+            
+        }
+        .posicao{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            width: 100%;
+            color: white;
+            height: 11.1%;
+            
+        }
+        #zerar{
+            width: 100%;
+            opacity: 100%;
+            height: 4%;
+            
+        }
+        .marcadores_letra{
+            display: flex;
+            position: relative;
+            justify-content: center;
+            width: 50%;
+            left: 60%;
+            align-items: center;
+            height: 11.1%;
+            color: white;
+            
+        }
+        .marcadores_numero{
+            display: flex;
+            justify-content: center;
+            width: 100%;
+            align-items: center;
+            height: 4%;
+            color: white;
+            /*background-color: brown;*/
+        }
+        .claro{
+            background-color: #F0D9B5;
+        }
+        .escuro{
+            background-color: #B58863;
+        }
+
+        
+    </style>
+</head>
+<body>
+    <div id="corpo">
+            <div id="plataforma">
+                <div id="posicoes">
+                    <div id="zerar"></div>
+                    <div class="marcadores_letra"><STRong>A</STRong></div>
+                    <div class="marcadores_letra"><strong>B</strong></div>
+                    <div class="marcadores_letra"><strong>C</strong></div>
+                    <div class="marcadores_letra"><strong>D</strong></div>
+                    <div class="marcadores_letra"><strong>E</strong></div>
+                    <div class="marcadores_letra"><strong>F</strong></div>
+                    <div class="marcadores_letra"><strong>G</strong></div>
+                    <div class="marcadores_letra"><strong>H</strong></div>      
+                </div>    
+
+                <div id="posicoes">
+                    <div class="marcadores_numero"><strong>1</strong></div>
+                    <div  class="posicao claro">A1</div>
+                    <div class="posicao escuro">A2</div>
+                    <div class="posicao claro">A1</div>
+                    <div class="posicao escuro">A2</div>
+                    <div class="posicao claro">A1</div>
+                    <div class="posicao escuro">A2</div>
+                    <div class="posicao claro">A1</div>
+                    <div class="posicao escuro">A2</div>    
+                </div>    
+
+                <div id="posicoes">
+                    <div class="marcadores_numero"><strong>2</strong></div>
+                    <div class="posicao escuro">A2</div>
+                    <div class="posicao claro" >A1</div>
+                    <div class="posicao escuro">A2</div>
+                    <div class="posicao claro">A1</div>
+                    <div class="posicao escuro">A2</div>
+                    <div class="posicao claro">A1</div>
+                    <div class="posicao escuro">A2</div>
+                    <div class="posicao claro">A1</div>
+                </div>
+                <div id="posicoes">
+                    <div class="marcadores_numero"><strong>3</strong></div>
+                    <div class="posicao claro">A1</div>
+                    <div class="posicao escuro">A2</div>
+                    <div class="posicao claro" >A1</div>
+                    <div class="posicao escuro">A2</div>
+                    <div class="posicao claro">A1</div>
+                    <div class="posicao escuro">A2</div>
+                    <div class="posicao claro">A1</div>
+                    <div class="posicao escuro">A2</div>    
+                </div>    
+
+                <div id="posicoes">
+                    <div class="marcadores_numero"><strong>4</strong></div>
+                    <div class="posicao escuro">A2</div>
+                    <div class="posicao claro">A1</div>
+                    <div class="posicao escuro">A2</div>
+                    <div class="posicao claro" >A1</div>
+                    <div class="posicao escuro">A2</div>
+                    <div class="posicao claro">A1</div>
+                    <div class="posicao escuro">A2</div>
+                    <div class="posicao claro">A1</div>
+                </div>
+                <div id="posicoes">
+                    <div class="marcadores_numero"><strong>6</strong></div>
+                    <div class="posicao claro">A1</div>
+                    <div class="posicao escuro">A2</div>
+                    <div class="posicao claro">A1</div>
+                    <div class="posicao escuro">A2</div>
+                    <div class="posicao claro" >A1</div>
+                    <div class="posicao escuro">A2</div>
+                    <div class="posicao claro">A1</div>
+                    <div class="posicao escuro">A2</div>    
+                </div>    
+
+                <div id="posicoes">
+                    <div class="marcadores_numero"><strong>6</strong></div>
+                    <div class="posicao escuro">A2</div>
+                    <div class="posicao claro">A1</div>
+                    <div class="posicao escuro">A2</div>
+                    <div class="posicao claro">A1</div>
+                    <div class="posicao escuro">A2</div>
+                    <div class="posicao claro" >A1</div>
+                    <div class="posicao escuro">A2</div>
+                    <div class="posicao claro">A1</div>
+                </div>
+                <div id="posicoes">
+                    <div class="marcadores_numero"><strong>7</strong></div>
+                    <div class="posicao claro">A1</div>
+                    <div class="posicao escuro">A2</div>
+                    <div class="posicao claro">A1</div>
+                    <div class="posicao escuro">A2</div>
+                    <div class="posicao claro">A1</div>
+                    <div class="posicao escuro">A2</div>
+                    <div class="posicao claro" >A1</div>
+                    <div class="posicao escuro">A2</div>    
+                </div>    
+
+                <div id="posicoes">
+                    <div class="marcadores_numero"><strong>8</strong></div>
+                    <div class="posicao escuro">A2</div>
+                    <div class="posicao claro">A1</div>
+                    <div class="posicao escuro">A2</div>
+                    <div class="posicao claro">A1</div>
+                    <div class="posicao escuro">A2</div>
+                    <div class="posicao claro">A1</div>
+                    <div class="posicao escuro">A2</div>
+                    <div class="posicao claro" >A1</div>
+                </div>
+    
+    </div>
+    </div>
+    </div>
+</body>
+</html>
